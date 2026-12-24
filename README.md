@@ -16,12 +16,11 @@
   <img src="assets/banner.webp" width="100%" alt="Traitor banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Traitor screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Traitor screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Traitor screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Traitor screenshot 3" />
 </p>
 
 ## Features
 
-- **Why Players Choose Traitor:** Weekly Content Updates: Fresh new mini-games are added regularly to keep the library exciting.
 - **Accessible Controls:** Super easy to play and navigate, making it a great choice for casual players.
 - **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
 - **Offline Support:** No active internet connection required for the majority of the featured titles.

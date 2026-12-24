@@ -8,25 +8,24 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Traitor-imposter-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Traitor-imposter-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Traitor** — Discover imposters, escapesand more games in Traitor
+**Traitor** — Entdecken Sie Betrüger, Fluchtversuche und weitere Spiele in Traitor
 
-[**⬇ Download Traitor APK**](https://github.com/WireonwebLabs/Traitor-imposter-Games/releases/download/v15/Traitor-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Traitor-imposter-Games/releases) · [Webseite](https://wireonweblabs.netlify.app/app/traitor)
+[**⬇ Traitor APK herunterladen**](https://github.com/WireonwebLabs/Traitor-imposter-Games/releases/download/v15/Traitor-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Traitor-imposter-Games/releases) · [Webseite](https://wireonweblabs.netlify.app/app/traitor)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Traitor banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Traitor screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Traitor screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Traitor screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Traitor screenshot 3" />
 </p>
 
 ## Funktionen
 
-- **Why Players Choose Traitor:** Weekly Content Updates: Fresh new mini-games are added regularly to keep the library exciting.
-- **Accessible Controls:** Super easy to play and navigate, making it a great choice for casual players.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the featured titles.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **Zugängliche Bedienelemente:** Super einfach zu spielen und zu navigieren, was es zu einer großartigen Wahl für Gelegenheitsspieler macht.
+- **Lebendige Visuals:** Genießen Sie farbenfrohe Grafiken gepaart mit einer reibungslosen, zufriedenstellenden Spielmechanik.
+- **Offline-Support:** Für die meisten der vorgestellten Titel ist keine aktive Internetverbindung erforderlich.
+- **Geteilte Bestenlisten:** Fordern Sie Ihre Freunde heraus und verfolgen Sie Ihre Highscores in globalen Bestenlisten.
+- **Strukturierter Fortschritt:** Völlig kostenlos spielbar mit transparenten Belohnungen im Spiel.
 
 ## Installation
 
@@ -39,4 +38,4 @@
 
 Erstellt von [WireonwebLabs](https://wireonweblabs.netlify.app) · Support: wireonweblabs@gmail.com
 
-<sub>Schlüsselwörter: traitor, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Schlüsselwörter: Verräter, retro & arcade, Android-Spiele, Retro-Spiele, Arkade, mobiles Spielen, APK-Download</sub>
